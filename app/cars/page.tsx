@@ -37,7 +37,7 @@ const cars = [
     transmission: "Automatic",
     make: "Toyota",
     condition: "Excellent",
-    location: "Eldoret",
+    location: "Migori",
     featured: true,
   },
   {
@@ -51,7 +51,7 @@ const cars = [
     transmission: "CVT",
     make: "Nissan",
     condition: "Good",
-    location: "Eldoret",
+    location: "Migori",
     featured: true,
   },
   {
@@ -65,7 +65,7 @@ const cars = [
     transmission: "CVT",
     make: "Honda",
     condition: "Excellent",
-    location: "Eldoret",
+    location: "Migori",
     featured: false,
   },
   {
@@ -79,7 +79,7 @@ const cars = [
     transmission: "Manual",
     make: "Mazda",
     condition: "Good",
-    location: "Eldoret",
+    location: "Migori",
     featured: false,
   },
   {
@@ -93,7 +93,7 @@ const cars = [
     transmission: "CVT",
     make: "Toyota",
     condition: "Fair",
-    location: "Eldoret",
+    location: "Migori",
     featured: false,
   },
   {
@@ -107,7 +107,7 @@ const cars = [
     transmission: "CVT",
     make: "Subaru",
     condition: "Excellent",
-    location: "Eldoret",
+    location: "Migori",
     featured: true,
   },
 ]

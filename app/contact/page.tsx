@@ -4,6 +4,7 @@ import { Button } from "@/components/ui/button"
 import { Card, CardContent } from "@/components/ui/card"
 import { Phone, MessageCircle, MapPin, ArrowLeft } from "lucide-react"
 import Link from "next/link"
+import { LOCATION_FULL, SITE_NAME, SITE_NAME_SHORT } from "@/lib/site"
 
 export default function ContactPage() {
   const handleWhatsAppClick = (message?: string) => {
@@ -92,9 +93,8 @@ export default function ContactPage() {
               <div className="text-center">
                 <MapPin className="w-16 h-16 text-muted-foreground mx-auto mb-4" />
                 <h3 className="font-heading font-bold text-xl mb-2">Visit Our Showroom</h3>
-                <p className="text-muted-foreground mb-2">Eldoret-Nakuru Highway</p>
-                <p className="text-muted-foreground mb-2">Opposite Moi University</p>
-                <p className="text-muted-foreground">Eldoret, Kenya</p>
+                <p className="text-muted-foreground mb-2">Migori town centre</p>
+                <p className="text-muted-foreground">{LOCATION_FULL}</p>
                 <div className="mt-4 space-y-1">
                   <p className="text-sm text-muted-foreground">Monday - Friday: 8:00 AM - 6:00 PM</p>
                   <p className="text-sm text-muted-foreground">Saturday: 8:00 AM - 5:00 PM</p>
@@ -112,12 +112,12 @@ export default function ContactPage() {
             <div className="space-y-4">
               <div className="flex items-center space-x-2">
                 <div className="w-8 h-8 bg-primary rounded-lg flex items-center justify-center">
-                  <span className="text-primary-foreground font-heading font-bold text-sm">EGC</span>
+                  <span className="text-primary-foreground font-heading font-bold text-sm">{SITE_NAME_SHORT}</span>
                 </div>
-                <span className="font-heading font-bold text-xl">Eldoret Got Cars</span>
+                <span className="font-heading font-bold text-lg sm:text-xl">{SITE_NAME}</span>
               </div>
               <p className="text-secondary-foreground/80">
-                Your trusted partner for quality cars in Eldoret. We make car buying simple and affordable.
+                Your trusted partner for cars and property in Migori. We make buying simple and transparent.
               </p>
             </div>
 
@@ -186,14 +186,14 @@ export default function ContactPage() {
                 </div>
                 <div className="flex items-center space-x-2">
                   <MapPin className="w-4 h-4" />
-                  <span>Eldoret, Kenya</span>
+                  <span>{LOCATION_FULL}</span>
                 </div>
               </div>
             </div>
           </div>
 
           <div className="border-t border-secondary-foreground/20 mt-8 pt-8 text-center text-secondary-foreground/60">
-            <p>&copy; 2024 Eldoret Got Cars. All rights reserved.</p>
+            <p>&copy; 2024 {SITE_NAME}. All rights reserved.</p>
           </div>
         </div>
       </footer>

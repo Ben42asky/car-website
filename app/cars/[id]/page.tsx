@@ -29,6 +29,7 @@ import {
 } from "lucide-react"
 import Link from "next/link"
 import { useParams } from "next/navigation"
+import { LOCATION_FULL, SITE_NAME } from "@/lib/site"
 
 // Sample car data - in a real app, this would come from an API
 const carData = {
@@ -49,7 +50,7 @@ const carData = {
   make: "Toyota",
   model: "Corolla",
   condition: "Excellent",
-  location: "Eldoret",
+  location: "Migori",
   featured: true,
   description:
     "This well-maintained Toyota Corolla is in excellent condition with a full service history. Perfect for daily commuting with great fuel economy and reliability. The car has been garage-kept and shows minimal wear.",
@@ -84,10 +85,10 @@ const carData = {
     { date: "2023-01-10", service: "Full Service", mileage: 39500 },
   ],
   seller: {
-    name: "Eldoret Got Cars",
+    name: SITE_NAME,
     phone: "+254 700 000 000",
     whatsapp: "+254 700 000 000",
-    location: "Eldoret, Kenya",
+    location: LOCATION_FULL,
     rating: 4.8,
     reviews: 127,
   },

@@ -4,27 +4,27 @@
 @custom-variant dark (&:is(.dark *));
 
 :root {
-  /* Updated color scheme for Eldoret Got Cars branding */
+  /* SUNA Motors & Property Bazaar branding */
   --background: oklch(1 0 0); /* White background */
   --foreground: oklch(0.25 0 0); /* Dark gray text */
   --card: oklch(0.98 0 0); /* Light gray card background */
   --card-foreground: oklch(0.25 0 0); /* Dark gray card text */
   --popover: oklch(1 0 0); /* White popover */
   --popover-foreground: oklch(0.25 0 0); /* Dark gray popover text */
-  --primary: oklch(0.35 0.08 150); /* EGC Green #2A4E36 */
+  --primary: oklch(0.35 0.08 150); /* Brand green #2A4E36 */
   --primary-foreground: oklch(1 0 0); /* White text on green */
   --secondary: oklch(0.15 0 0); /* Black secondary */
   --secondary-foreground: oklch(1 0 0); /* White text on black */
   --muted: oklch(0.98 0 0); /* Light gray muted */
   --muted-foreground: oklch(0.25 0 0); /* Dark gray muted text */
-  --accent: oklch(0.35 0.08 150); /* EGC Green accent */
+  --accent: oklch(0.35 0.08 150); /* Brand green accent */
   --accent-foreground: oklch(1 0 0); /* White accent text */
   --destructive: oklch(0.577 0.245 27.325);
   --destructive-foreground: oklch(1 0 0);
   --border: oklch(0.92 0 0); /* Light border */
   --input: oklch(0.98 0 0); /* Light input background */
-  --ring: oklch(0.35 0.08 150 / 0.5); /* EGC Green ring with opacity */
-  --chart-1: oklch(0.35 0.08 150); /* EGC Green */
+  --ring: oklch(0.35 0.08 150 / 0.5); /* Brand green ring with opacity */
+  --chart-1: oklch(0.35 0.08 150); /* Brand green */
   --chart-2: oklch(0.25 0 0); /* Dark gray */
   --chart-3: oklch(0.6 0.15 260); /* Blue accent */
   --chart-4: oklch(0.95 0 0); /* Very light gray */
@@ -49,7 +49,7 @@
   --card-foreground: oklch(0.98 0 0); /* Light card text */
   --popover: oklch(0.15 0 0); /* Dark popover */
   --popover-foreground: oklch(0.98 0 0); /* Light popover text */
-  --primary: oklch(0.45 0.08 150); /* Lighter EGC Green for dark mode */
+  --primary: oklch(0.45 0.08 150); /* Lighter brand green for dark mode */
   --primary-foreground: oklch(0.15 0 0); /* Dark text on green */
   --secondary: oklch(0.25 0 0); /* Dark gray secondary */
   --secondary-foreground: oklch(0.98 0 0); /* Light text */
@@ -78,7 +78,7 @@
 }
 
 @theme inline {
-  /* Updated font variables for EGC typography */
+  /* Brand typography */
   --font-sans: var(--font-dm-sans);
   --font-heading: var(--font-space-grotesk);
   --font-mono: ui-monospace, SFMono-Regular, "SF Mono", Monaco, Consolas, "Liberation Mono", "Courier New", monospace;

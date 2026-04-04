@@ -3,6 +3,7 @@ import { Card, CardContent } from "@/components/ui/card"
 import { Badge } from "@/components/ui/badge"
 import { ArrowLeft, Users, Award, Shield, Heart } from "lucide-react"
 import Link from "next/link"
+import { LOCATION_CITY, SITE_NAME } from "@/lib/site"
 
 export default function AboutPage() {
   const teamMembers = [
@@ -37,12 +38,12 @@ export default function AboutPage() {
   ]
 
   const milestones = [
-    { year: "2018", event: "EGC Founded", description: "Started with a vision to make quality cars accessible" },
-    { year: "2019", event: "100 Cars Sold", description: "Reached our first major milestone" },
-    { year: "2021", event: "Expanded Showroom", description: "Moved to larger location on Eldoret-Nakuru Highway" },
-    { year: "2022", event: "Digital Platform", description: "Launched online car browsing and inquiry system" },
+    { year: "2018", event: "Suna Motors Founded", description: "Started with a vision for quality cars and property in Migori" },
+    { year: "2019", event: "100 Sales", description: "Reached our first major milestone" },
+    { year: "2021", event: "Expanded Showroom", description: "Moved to a larger location in Migori town" },
+    { year: "2022", event: "Digital Platform", description: "Launched online browsing and inquiry for cars and listings" },
     { year: "2023", event: "500+ Happy Customers", description: "Celebrated serving over 500 satisfied customers" },
-    { year: "2024", event: "Award Winner", description: "Recognized as 'Best Car Dealer in Eldoret'" },
+    { year: "2024", event: "Award Winner", description: `Recognized as a leading dealer in ${LOCATION_CITY}` },
   ]
 
   const values = [
@@ -64,7 +65,7 @@ export default function AboutPage() {
     {
       icon: Users,
       title: "Community Focus",
-      description: "We're proud to serve the Eldoret community and contribute to local economic growth.",
+      description: `We're proud to serve the ${LOCATION_CITY} community and contribute to local economic growth.`,
     },
   ]
 
@@ -98,9 +99,9 @@ export default function AboutPage() {
             <span className="text-primary block">Finding the Perfect Car</span>
           </h2>
           <p className="text-lg text-muted-foreground max-w-3xl mx-auto leading-relaxed">
-            At Eldoret Got Cars, we believe that everyone deserves access to quality, reliable vehicles at fair prices.
-            For over 6 years, we've been helping families and individuals in Eldoret find their perfect car within their
-            budget.
+            At {SITE_NAME}, we believe everyone deserves access to quality vehicles and property at fair prices. For over
+            6 years, we've been helping families and individuals in {LOCATION_CITY} find the right car or property within
+            their budget.
           </p>
         </div>
 
@@ -138,24 +139,23 @@ export default function AboutPage() {
             <h3 className="font-heading font-bold text-2xl lg:text-3xl mb-6">Our Story</h3>
             <div className="space-y-4 text-muted-foreground">
               <p>
-                Eldoret Got Cars was founded in 2018 with a simple mission: to make quality cars accessible to everyone
-                in our community. What started as a small operation has grown into one of Eldoret's most trusted car
-                dealerships.
+                {SITE_NAME} was founded in 2018 with a simple mission: to make quality cars and property accessible to
+                everyone in our community. What started as a small operation has grown into one of {LOCATION_CITY}'s
+                trusted dealerships.
               </p>
               <p>
-                Our founder, John Kipchoge, recognized that many people struggled to find reliable, affordable vehicles
-                in the 250K-1.5M price range. He set out to change that by creating a dealership that prioritizes
-                transparency, quality, and customer service above all else.
+                Our founder, John Kipchoge, recognized that many people struggled to find reliable vehicles and fairly
+                priced property. He set out to change that by building a business that prioritizes transparency, clear
+                pricing, and customer service above all else.
               </p>
               <p>
-                Today, we're proud to have helped over 500 families find their perfect car. Every vehicle in our
-                inventory is carefully selected and thoroughly inspected to ensure it meets our high standards for
-                quality and reliability.
+                Today, we're proud to have helped over 500 families find the right car or property. Every listing is
+                presented with photos and price tags so you know what to expect before you visit.
               </p>
             </div>
           </div>
           <div className="relative">
-            <img src="/placeholder.svg?height=400&width=600" alt="EGC Showroom" className="rounded-lg shadow-xl" />
+            <img src="/placeholder.svg?height=400&width=600" alt="Suna Motors showroom" className="rounded-lg shadow-xl" />
             <div className="absolute -bottom-6 -left-6 bg-card p-6 rounded-lg border shadow-lg">
               <div className="flex items-center space-x-3">
                 <div className="w-12 h-12 bg-primary/10 rounded-full flex items-center justify-center">
