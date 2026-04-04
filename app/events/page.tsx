@@ -5,15 +5,16 @@ import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card"
 import { Badge } from "@/components/ui/badge"
 import { Calendar, MapPin, Clock, Users, Car, Phone, MessageCircle } from "lucide-react"
 import Link from "next/link"
+import { SITE_NAME_SHORT } from "@/lib/site"
 
 export default function EventsPage() {
   const upcomingEvents = [
     {
       id: "1",
-      title: "EGC Car Show 2024",
+      title: `${SITE_NAME_SHORT} Car Show 2024`,
       date: "March 15, 2024",
       time: "10:00 AM - 6:00 PM",
-      location: "Eldoret Sports Club",
+      location: "Migori Stadium grounds",
       description: "Join us for our annual car show featuring the latest models, classic cars, and special deals.",
       image: "https://hebbkx1anhila5yf.public.blob.vercel-storage.com/image-xkhZLxMPXqVNNAE5PoVcTwXpS9yKJR.png",
       category: "Car Show",
@@ -25,7 +26,7 @@ export default function EventsPage() {
       title: "Test Drive Weekend",
       date: "March 22-23, 2024",
       time: "9:00 AM - 5:00 PM",
-      location: "EGC Showroom",
+      location: `${SITE_NAME_SHORT} Showroom, Migori`,
       description: "Experience our premium collection with extended test drives and special financing offers.",
       image: "https://hebbkx1anhila5yf.public.blob.vercel-storage.com/image-xkhZLxMPXqVNNAE5PoVcTwXpS9yKJR.png",
       category: "Test Drive",
@@ -37,7 +38,7 @@ export default function EventsPage() {
       title: "Car Maintenance Workshop",
       date: "April 5, 2024",
       time: "2:00 PM - 5:00 PM",
-      location: "EGC Service Center",
+      location: `${SITE_NAME_SHORT} Service Center, Migori`,
       description: "Learn essential car maintenance tips from our expert mechanics. Free for all customers.",
       image: "https://hebbkx1anhila5yf.public.blob.vercel-storage.com/image-xkhZLxMPXqVNNAE5PoVcTwXpS9yKJR.png",
       category: "Workshop",
@@ -209,7 +210,7 @@ export default function EventsPage() {
               variant="outline"
               size="lg"
               onClick={() => {
-                const message = "Hi! I'd love to learn more fun car facts and stay updated with EGC!"
+                const message = `Hi! I'd love to learn more fun car facts and stay updated with ${SITE_NAME_SHORT}!`
                 window.open(`https://wa.me/2540739086042?text=${encodeURIComponent(message)}`, "_blank")
               }}
             >

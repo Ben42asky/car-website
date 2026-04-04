@@ -3,6 +3,7 @@ import { Card, CardContent } from "@/components/ui/card"
 import { Badge } from "@/components/ui/badge"
 import { ArrowLeft, Calendar, User, Clock, Share2, Heart, MessageCircle, ArrowRight } from "lucide-react"
 import Link from "next/link"
+import { SITE_NAME, SITE_NAME_SHORT } from "@/lib/site"
 
 export default function BlogPostPage() {
   // Sample blog post data - in a real app, this would be fetched based on the slug
@@ -60,7 +61,7 @@ export default function BlogPostPage() {
         <li>Personal loans</li>
       </ul>
       
-      <p>Remember, buying a car is a significant investment. Take your time, do your research, and don't rush into a decision. At Eldoret Got Cars, we're here to help guide you through the process and ensure you find the perfect vehicle for your needs and budget.</p>
+      <p>Remember, buying a car is a significant investment. Take your time, do your research, and don't rush into a decision. At ${SITE_NAME}, we're here to help guide you through the process and ensure you find the perfect vehicle for your needs and budget.</p>
     `,
     author: "John Kipchoge",
     date: "December 15, 2024",
@@ -169,7 +170,7 @@ export default function BlogPostPage() {
               </div>
               <div>
                 <p className="font-semibold">{post.author}</p>
-                <p className="text-sm text-muted-foreground">Car Expert & EGC Founder</p>
+                <p className="text-sm text-muted-foreground">Car Expert & {SITE_NAME_SHORT} Founder</p>
               </div>
             </div>
 

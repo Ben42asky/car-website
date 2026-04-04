@@ -15,7 +15,8 @@ export default function FloatingWhatsApp() {
   }, [])
 
   const handleWhatsAppClick = () => {
-    const message = "Hi! I'm interested in your cars. Can you help me find the right vehicle?"
+    const message =
+      "Hi! I'm interested in your cars or property listings in Migori. Can you help me find the right option?"
     const whatsappUrl = `https://wa.me/254739086042?text=${encodeURIComponent(message)}`
     window.open(whatsappUrl, "_blank")
   }

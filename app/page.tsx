@@ -8,6 +8,7 @@ import { CarSlideshow } from "@/components/car-slideshow"
 import { Phone, MessageCircle, Star, MapPin, ChevronRight, Shield, Award, Clock } from "lucide-react"
 import { useState } from "react"
 import Link from "next/link"
+import { LOCATION_CITY, LOCATION_FULL, SITE_NAME, SITE_NAME_SHORT, SITE_TAGLINE } from "@/lib/site"
 
 export default function HomePage() {
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false)
@@ -164,13 +165,15 @@ export default function HomePage() {
               <div className="w-12 h-12 rounded-xl overflow-hidden shadow-lg">
                 <img
                   src="https://hebbkx1anhila5yf.public.blob.vercel-storage.com/eldoret.png-ipNioWrJfWnwuoXUaHVqxpoz1XIfyL.jpeg"
-                  alt="Eldoret Got Cars Logo"
+                  alt={`${SITE_NAME} logo`}
                   className="w-full h-full object-cover"
                 />
               </div>
-              <div className="flex flex-col">
-                <span className="font-heading font-bold text-xl text-foreground">Eldoret Got Cars</span>
-                <span className="text-xs text-muted-foreground hidden sm:block">Quality Cars Since 2018</span>
+              <div className="flex flex-col min-w-0 max-w-[min(100%,14rem)] sm:max-w-md">
+                <span className="font-heading font-bold text-sm sm:text-base lg:text-lg text-foreground leading-tight">
+                  {SITE_NAME}
+                </span>
+                <span className="text-xs text-muted-foreground hidden sm:block">{SITE_TAGLINE}</span>
               </div>
             </div>
 
@@ -252,19 +255,19 @@ export default function HomePage() {
                   className="bg-primary/10 text-primary border-primary/20 hover:bg-primary/15 transition-all duration-200 animate-pulse"
                 >
                   <Shield className="w-3 h-3 mr-1" />
-                  Trusted Car Dealer in Eldoret
+                  Trusted in {LOCATION_CITY}
                 </Badge>
 
                 <h1 className="font-heading font-bold text-4xl lg:text-6xl xl:text-7xl text-foreground leading-tight">
-                  Find Your Perfect Car
+                  Cars &amp; Property
                   <span className="text-primary block bg-gradient-to-r from-primary to-primary/80 bg-clip-text text-transparent">
-                    Today
+                    in Migori
                   </span>
                 </h1>
 
                 <p className="text-lg lg:text-xl text-muted-foreground max-w-lg leading-relaxed">
-                  Quality vehicles at unbeatable prices. Easy financing, trusted service, and Kenya's widest selection
-                  of pre-owned cars from 250K to 1.5M Ksh.
+                  Suna Motors lists vehicles and property with photos and clear price tags. Prices vary by listing—browse
+                  in person or message us for financing and viewing.
                 </p>
               </div>
             </div>
@@ -413,7 +416,7 @@ export default function HomePage() {
         <div className="absolute inset-0 bg-grid-pattern opacity-10"></div>
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative">
           <div className="text-center mb-12">
-            <h2 className="font-heading font-bold text-3xl lg:text-4xl mb-4">Why Choose EGC?</h2>
+            <h2 className="font-heading font-bold text-3xl lg:text-4xl mb-4">Why Choose {SITE_NAME_SHORT}?</h2>
             <p className="text-primary-foreground/80">Trusted by thousands of satisfied customers across Kenya</p>
           </div>
 
@@ -443,12 +446,13 @@ export default function HomePage() {
             <div className="space-y-4">
               <div className="flex items-center space-x-2">
                 <div className="w-8 h-8 bg-primary rounded-lg flex items-center justify-center">
-                  <span className="text-primary-foreground font-heading font-bold text-sm">EGC</span>
+                  <span className="text-primary-foreground font-heading font-bold text-sm">{SITE_NAME_SHORT}</span>
                 </div>
-                <span className="font-heading font-bold text-xl">Eldoret Got Cars</span>
+                <span className="font-heading font-bold text-lg sm:text-xl">{SITE_NAME}</span>
               </div>
               <p className="text-secondary-foreground/80">
-                Your trusted partner for quality cars in Eldoret. We make car buying simple and affordable.
+                Your trusted partner for cars and property in {LOCATION_CITY}. Clear pricing, photos, and honest
+                service.
               </p>
             </div>
 
@@ -517,14 +521,14 @@ export default function HomePage() {
                 </div>
                 <div className="flex items-center space-x-2">
                   <MapPin className="w-4 h-4" />
-                  <span>Eldoret, Kenya</span>
+                  <span>{LOCATION_FULL}</span>
                 </div>
               </div>
             </div>
           </div>
 
           <div className="border-t border-secondary-foreground/20 mt-8 pt-8 text-center text-secondary-foreground/60">
-            <p>&copy; 2024 Eldoret Got Cars. All rights reserved.</p>
+            <p>&copy; 2024 {SITE_NAME}. All rights reserved.</p>
           </div>
         </div>
       </footer>

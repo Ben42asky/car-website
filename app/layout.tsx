@@ -3,6 +3,7 @@ import type { Metadata } from "next"
 import { Space_Grotesk, DM_Sans } from "next/font/google"
 import "./globals.css"
 import FloatingWhatsApp from "@/components/floating-whatsapp"
+import { LOCATION_CITY, SITE_NAME } from "@/lib/site"
 
 const spaceGrotesk = Space_Grotesk({
   subsets: ["latin"],
@@ -19,9 +20,8 @@ const dmSans = DM_Sans({
 })
 
 export const metadata: Metadata = {
-  title: "Eldoret Got Cars - Quality Cars 250K-1.5M",
-  description:
-    "Find your perfect car in Eldoret. Quality vehicles from 250K to 1.5M Ksh. Trusted dealership with easy financing options.",
+  title: `${SITE_NAME} | Cars & property in ${LOCATION_CITY}`,
+  description: `Car dealership and property listings in ${LOCATION_CITY}. Quality vehicles at varied prices with photos and clear pricing. Visit ${SITE_NAME}.`,
   generator: "v0.app",
 }
 
