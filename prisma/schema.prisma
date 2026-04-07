@@ -1,0 +1,50 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "sqlite"
+  url      = env("DATABASE_URL")
+}
+
+/// Inventory vehicle: core fields are columns; detailed specs/features/history are JSON for flexibility.
+model Car {
+  id             Int      @id @default(autoincrement())
+  name           String
+  make           String
+  model          String?
+  year           Int
+  priceKsh       Int
+  mileageKm      Int
+  fuel           String
+  transmission   String
+  condition      String
+  location       String
+  description    String
+  featured       Boolean  @default(false)
+  verified       Boolean  @default(false)
+  negotiable     Boolean  @default(true)
+  views          Int      @default(0)
+  postedAt       DateTime?
+  createdAt      DateTime @default(now())
+  updatedAt      DateTime @updatedAt
+
+  /// Key/value technical specs shown under Specifications (e.g. engine, power, color).
+  specifications Json
+  /// List of feature strings.
+  features       Json
+  /// Service records: { date, service, mileage }[]
+  serviceHistory Json
+
+  images CarImage[]
+}
+
+model CarImage {
+  id        Int    @id @default(autoincrement())
+  carId     Int
+  car       Car    @relation(fields: [carId], references: [id], onDelete: Cascade)
+  url       String
+  sortOrder Int    @default(0)
+
+  @@index([carId])
+}
