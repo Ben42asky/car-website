@@ -11,33 +11,33 @@
   --card-foreground: oklch(0.25 0 0); /* Dark gray card text */
   --popover: oklch(1 0 0); /* White popover */
   --popover-foreground: oklch(0.25 0 0); /* Dark gray popover text */
-  --primary: oklch(0.35 0.08 150); /* Brand green #2A4E36 */
-  --primary-foreground: oklch(1 0 0); /* White text on green */
+  --primary: oklch(0.82 0.16 85); /* Logo gold */
+  --primary-foreground: oklch(0.18 0 0); /* Dark text on gold */
   --secondary: oklch(0.15 0 0); /* Black secondary */
   --secondary-foreground: oklch(1 0 0); /* White text on black */
   --muted: oklch(0.98 0 0); /* Light gray muted */
   --muted-foreground: oklch(0.25 0 0); /* Dark gray muted text */
-  --accent: oklch(0.35 0.08 150); /* Brand green accent */
+  --accent: oklch(0.55 0.18 250); /* Logo blue */
   --accent-foreground: oklch(1 0 0); /* White accent text */
   --destructive: oklch(0.577 0.245 27.325);
   --destructive-foreground: oklch(1 0 0);
   --border: oklch(0.92 0 0); /* Light border */
   --input: oklch(0.98 0 0); /* Light input background */
-  --ring: oklch(0.35 0.08 150 / 0.5); /* Brand green ring with opacity */
-  --chart-1: oklch(0.35 0.08 150); /* Brand green */
+  --ring: oklch(0.82 0.16 85 / 0.45); /* Gold ring with opacity */
+  --chart-1: oklch(0.82 0.16 85); /* Gold */
   --chart-2: oklch(0.25 0 0); /* Dark gray */
-  --chart-3: oklch(0.6 0.15 260); /* Blue accent */
+  --chart-3: oklch(0.55 0.18 250); /* Blue */
   --chart-4: oklch(0.95 0 0); /* Very light gray */
   --chart-5: oklch(0.97 0.02 85); /* Light yellow */
   --radius: 0.5rem;
   --sidebar: oklch(0.98 0 0);
   --sidebar-foreground: oklch(0.25 0 0);
-  --sidebar-primary: oklch(0.35 0.08 150);
-  --sidebar-primary-foreground: oklch(1 0 0);
+  --sidebar-primary: oklch(0.82 0.16 85);
+  --sidebar-primary-foreground: oklch(0.18 0 0);
   --sidebar-accent: oklch(0.15 0 0);
   --sidebar-accent-foreground: oklch(1 0 0);
   --sidebar-border: oklch(0.92 0 0);
-  --sidebar-ring: oklch(0.35 0.08 150 / 0.5);
+  --sidebar-ring: oklch(0.82 0.16 85 / 0.45);
   --font-dm-sans: "DM Sans", sans-serif;
   --font-space-grotesk: "Space Grotesk", sans-serif;
 }
@@ -49,32 +49,32 @@
   --card-foreground: oklch(0.98 0 0); /* Light card text */
   --popover: oklch(0.15 0 0); /* Dark popover */
   --popover-foreground: oklch(0.98 0 0); /* Light popover text */
-  --primary: oklch(0.45 0.08 150); /* Lighter brand green for dark mode */
-  --primary-foreground: oklch(0.15 0 0); /* Dark text on green */
+  --primary: oklch(0.78 0.16 85); /* Gold (dark mode) */
+  --primary-foreground: oklch(0.16 0 0); /* Dark text on gold */
   --secondary: oklch(0.25 0 0); /* Dark gray secondary */
   --secondary-foreground: oklch(0.98 0 0); /* Light text */
   --muted: oklch(0.25 0 0); /* Dark muted */
   --muted-foreground: oklch(0.7 0 0); /* Medium gray text */
-  --accent: oklch(0.45 0.08 150); /* Lighter green accent */
-  --accent-foreground: oklch(0.15 0 0); /* Dark accent text */
+  --accent: oklch(0.62 0.2 250); /* Blue (dark mode) */
+  --accent-foreground: oklch(0.12 0 0); /* Dark accent text */
   --destructive: oklch(0.6 0.2 25);
   --destructive-foreground: oklch(0.98 0 0);
   --border: oklch(0.25 0 0); /* Dark border */
   --input: oklch(0.25 0 0); /* Dark input */
-  --ring: oklch(0.45 0.08 150 / 0.5); /* Light green ring */
-  --chart-1: oklch(0.45 0.08 150);
+  --ring: oklch(0.78 0.16 85 / 0.45); /* Gold ring */
+  --chart-1: oklch(0.78 0.16 85);
   --chart-2: oklch(0.7 0 0);
-  --chart-3: oklch(0.7 0.15 260);
+  --chart-3: oklch(0.62 0.2 250);
   --chart-4: oklch(0.6 0.2 25);
   --chart-5: oklch(0.65 0.15 70);
   --sidebar: oklch(0.18 0 0);
   --sidebar-foreground: oklch(0.98 0 0);
-  --sidebar-primary: oklch(0.45 0.08 150);
-  --sidebar-primary-foreground: oklch(0.15 0 0);
+  --sidebar-primary: oklch(0.78 0.16 85);
+  --sidebar-primary-foreground: oklch(0.16 0 0);
   --sidebar-accent: oklch(0.25 0 0);
   --sidebar-accent-foreground: oklch(0.98 0 0);
   --sidebar-border: oklch(0.25 0 0);
-  --sidebar-ring: oklch(0.45 0.08 150 / 0.5);
+  --sidebar-ring: oklch(0.78 0.16 85 / 0.45);
 }
 
 @theme inline {
